@@ -40,6 +40,8 @@ From outside you see 2 cm more of the tyres under the covers. The springs are hi
 
 Total ratio: 36/14 × 32/20 = 4.11. One turn of the cranks is 4.11 turns of the wheels.
 
+▶ **[Watch the drive move](https://youtu.be/bw3HZExq-7s)**, a 3D animation from the model: first the pedals up close, then the whole drive with a transparent rider.
+
 ![Cranks and front gearbox](images/v7.1-crank-gearbox.webp)
 
 ![Rear lean joint with the shaft inside](images/v7.1-lean-joint.webp)
