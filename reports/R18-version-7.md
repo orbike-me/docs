@@ -12,7 +12,7 @@ This is a model of shape and movement, not a design ready to build. The strength
 
 ![The whole drive. The hull, spheres and rider are transparent](images/v7.1-drive-xray.webp)
 
-**Film:** [Sunset Ride in Koszalin](https://youtu.be/pFDf95ce8Gw). Version 7 starts from its pedals and rides through Koszalin, Poland. It was generated with AI: the place is real, the ride is not, and it is not a test of the drive.
+▶ **[Watch the version 7 film](https://youtu.be/pFDf95ce8Gw)**: a ride through the city. It is a concept film, not a test of the drive.
 
 ## Version 7.1: room for the front tyres
 
