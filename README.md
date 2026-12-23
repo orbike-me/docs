@@ -1,0 +1,55 @@
+<p align="center"><img src="brand/logo-light/orbike-horizontal-banner.png" alt="Orbike" width="420"></p>
+
+# Orbike design documents
+
+[![Documents: CC BY-SA 4.0](https://img.shields.io/badge/documents-CC_BY--SA_4.0-b5efff)](LICENSE)
+[![Discord](https://img.shields.io/badge/chat-Discord-5865f2)](https://discord.gg/kVjJN4uqZz)
+[![Website](https://img.shields.io/badge/website-orbike.me-ee7a14)](https://orbike.me)
+
+Orbike is a one-person pedal vehicle with electric assist. The rider leans like on a bike while four wheels, hidden under two spheres of light, stay flat on the road. This repository holds the reports behind it: what we calculated, what we tested and what we got wrong.
+
+![Version 6 from behind, rider leaning 20 degrees, wheels flat on the ground](reports/images/v6-rear.webp)
+
+## Start here
+
+1. [The core principle](reports/R02-rider-balances-like-on-a-bike.md): why the rider keeps the balance and the track width hardly matters.
+2. [The shaft and the cam](reports/R09-version-4.md#the-seat-support): how ordinary parts put the pivot at road level.
+3. [Version 6](reports/R13-version-6.md): the current model, its tests and its known fault.
+4. [All reports](reports/README.md), in order.
+
+You can also [lean the rider yourself](https://orbike.me/#lab) in the simulation on the website.
+
+## Version 6 in numbers
+
+| | | | |
+| --- | --- | --- | --- |
+| Length | 2.49 m | Wheel diameter | 356 mm |
+| Width | 0.70 m | Track, each axle | 0.24 m |
+| Height with rider | 1.56 m | Lean | up to 35° |
+| Seat height | 0.72 m | Turn radius | 4.1 m |
+| Wheelbase | 1.66 m | Motor | 250 W, assist up to 25 km/h |
+
+These numbers come from the 3D model. **Nothing has been built yet**, the strength of the frame has not been calculated, and the masses are estimates.
+
+## Help us find the mistakes
+
+The most useful thing you can do is check a number. Every report ends with a list of what has not been checked, and the [open issues](https://github.com/orbike-me/docs/issues) turn those lists into tasks. Read the [contributing guide](https://github.com/orbike-me/.github/blob/main/CONTRIBUTING.md) or ask on [Discord](https://discord.gg/kVjJN4uqZz).
+
+## Contents
+
+| Folder | What is inside |
+| --- | --- |
+| [reports](reports) | Design reports with pictures |
+| [brand](brand) | Logo files and colours |
+
+Related repositories: [orbike-electronics](https://github.com/orbike-me/orbike-electronics), [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print), [website](https://github.com/orbike-me/website).
+
+## Licence
+
+- Reports and pictures: [CC BY-SA 4.0](LICENSE). Credit "Orbike, orbike.me".
+- The mechanical design they describe: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).
+- The Orbike name and everything in [brand](brand) are not covered by these licences; see the [brand rules](https://github.com/orbike-me/.github/blob/main/TRADEMARKS.md).
+
+The documents are shared without any warranty. If you build from them, you are responsible for testing the result and for the law where you ride.
+
+<sub>Designed by <a href="https://visaroy.com">Visaroy™</a>. Written with the help of AI, see the <a href="https://github.com/orbike-me/.github/blob/main/AI_POLICY.md">AI policy</a>.</sub>
