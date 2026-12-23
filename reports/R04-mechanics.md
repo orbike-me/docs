@@ -57,3 +57,7 @@ When the rider balances correctly, their force enters the road between the wheel
 | Cradle clearance without rider | 38° lean | 13.9 cm with cranks level; about 4 cm with the pedal down (calculated) |
 
 Found and fixed on the way: the rear arm cut through the disc; a knuckle arm touched the front damper at 25°; the lean clamp entered the sphere; the beam cut through the sphere walls.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

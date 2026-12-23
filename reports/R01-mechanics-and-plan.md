@@ -95,3 +95,7 @@ Two large spheres joined by a slim, low beam. The cradle with the seat, pedals a
 ## 8. Decisions this report left open
 
 Track of 0.40 or 0.50 m; active or mechanical lean; 20" or 16" wheels; colour; render engine. R02 answers them.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

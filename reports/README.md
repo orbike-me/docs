@@ -18,3 +18,7 @@ Every stage of the model ends with a report of its calculations and tests, inclu
 The electronics reports (R11 and R14) live with the code in [orbike-electronics](https://github.com/orbike-me/orbike-electronics), and the 3D printing report (R16) in [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print). The missing numbers are internal notes or work that is not finished.
 
 The reports were written in Polish and translated with the help of AI. Internal file paths and project housekeeping are left out; the numbers are unchanged. If a sentence makes no sense, please [open an issue](https://github.com/orbike-me/docs/issues).
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

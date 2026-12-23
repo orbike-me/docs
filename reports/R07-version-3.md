@@ -75,3 +75,7 @@ Left for version 4: a caster angle of about 5–8° so that the handlebar centre
 ![Version 3 without spheres: wheels, suspension and steering cables](images/v3-chassis-front.webp)
 
 ![Version 3 without spheres, from the side](images/v3-chassis-side.webp)
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

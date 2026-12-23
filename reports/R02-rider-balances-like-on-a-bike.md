@@ -47,3 +47,7 @@ The goal is: **the rider balances on an axis and leans like on a bicycle. The hu
 ## 5. Effect on the LEDs
 
 The rider's lean φ now reaches the full range of a bicycle, up to 38°. The axis of the light pattern tilts by φ, so the spheres seem to lean with the rider although they stand still.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

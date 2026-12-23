@@ -100,3 +100,7 @@ The current design is in [orbike-electronics](https://github.com/orbike-me/orbik
 ## 7. The name
 
 Before "Orbike" was chosen, the ideas included Ballet, Bal4nce, Dubble, Oove, Spheel, Marbl, Roll2 and Gl0b.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

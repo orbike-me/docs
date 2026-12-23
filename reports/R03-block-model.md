@@ -43,3 +43,7 @@ Notes for the next stage:
 4. Suspension travel is not modelled yet. The tyre has about 3 cm of clearance in the sphere.
 
 ![The block model leaning 30 degrees](images/v0-lean.webp)
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

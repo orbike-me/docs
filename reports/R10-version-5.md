@@ -59,3 +59,7 @@ The symmetry test counts how many LEDs land within 6 mm of another one after a t
 - How visible real LEDs are in sunlight. The brightness in the renders is chosen for the picture.
 - Whether the tablet hides the road, and how comfortable the screen is to read.
 - Whether the tablet and phone mounts survive vibration.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

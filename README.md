@@ -46,7 +46,9 @@ Related repositories: [orbike-electronics](https://github.com/orbike-me/orbike-e
 
 ## Licence
 
-- Reports and pictures: [CC BY-SA 4.0](LICENSE). Credit "Orbike, orbike.me".
+Copyright (C) 2026 [Visaroy](https://visaroy.com). Full notice: [NOTICE.md](NOTICE.md).
+
+- Reports and pictures: [CC BY-SA 4.0](LICENSE). Credit "Orbike by Visaroy, orbike.me".
 - The mechanical design they describe: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).
 - The Orbike name and everything in [brand](brand) are not covered by these licences; see the [brand rules](https://github.com/orbike-me/.github/blob/main/TRADEMARKS.md).
 

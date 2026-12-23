@@ -75,3 +75,7 @@ The knees bend more than on a bicycle, because the feet have to fit above the fr
 - Spray. Without mudguards on the spheres, only the fairing and the tail stop water, and they do not cover the sides.
 - How the headlight lights the road from its new place, and whether the lights meet the rules.
 - The comfort of the position on a real person.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

@@ -62,3 +62,7 @@ One lesson: the first LED pattern could not be read from the side, because in pr
 3. The rims are plain discs, the cockpit is simplified and the mannequin is made of blocks.
 
 ![Version 1 from behind](images/v1-rear.webp)
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

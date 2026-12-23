@@ -77,3 +77,7 @@ The pattern turns with the distance travelled, and its axis follows the steering
 - How the suspension works on bumps while leaning.
 - Real masses. The shape of the cam depends on them, so weigh the parts before cutting it.
 - The choice of specific tyres and motor.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>
