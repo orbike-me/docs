@@ -16,7 +16,8 @@ Orbike is a one-person pedal vehicle with electric assist. The rider leans like 
 2. [The shaft and the cam](reports/R09-version-4.md#the-seat-support): how ordinary parts put the pivot at road level.
 3. [The pedal drive](reports/R15-version-7-drive.md): why a shaft can pass through the lean axis.
 4. [Version 7.1](reports/R18-version-7.md): the current model, its tests and what is not checked yet.
-5. [All reports](reports/README.md), in order.
+5. [The 3D model](model/README.md): a Blender file you can lean, steer and take apart.
+6. [All reports](reports/README.md), in order.
 
 You can also [lean the rider yourself](https://orbike.me/#lab) in the simulation on the website.
 
@@ -44,6 +45,7 @@ The most useful thing you can do is check a number. Every report ends with a lis
 | Folder | What is inside |
 | --- | --- |
 | [reports](reports) | Design reports with pictures |
+| [model](model) | Version 7.1 as a Blender file |
 | [brand](brand) | Logo files and colours |
 
 Related repositories: [orbike-electronics](https://github.com/orbike-me/orbike-electronics), [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print), [orbike-web](https://github.com/orbike-me/orbike-web).
@@ -53,7 +55,7 @@ Related repositories: [orbike-electronics](https://github.com/orbike-me/orbike-e
 Copyright (C) 2026 [Visaroy](https://visaroy.com). Full notice: [NOTICE.md](NOTICE.md).
 
 - Reports and pictures: [CC BY-SA 4.0](LICENSE). Credit "Orbike by Visaroy, orbike.me".
-- The mechanical design they describe: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).
+- The 3D model and the mechanical design: [CERN-OHL-S-2.0](model/LICENSE).
 - The Orbike name and everything in [brand](brand) are not covered by these licences; see the [brand rules](https://github.com/orbike-me/.github/blob/main/TRADEMARKS.md).
 
 The documents are shared without any warranty. If you build from them, you are responsible for testing the result and for the law where you ride.

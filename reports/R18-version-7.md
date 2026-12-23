@@ -8,9 +8,9 @@
 
 In the version 7 model the pedals turn both rear wheels mechanically, even while the rider leans. A 250 W motor assists at the rear axle. The outside, the rider, the lean, the cockpit, the LEDs and the **flattened spheres** are the same as in version 6.
 
-This is a model of shape and movement, not a design ready to build. The strength of the parts has not been checked.
+This is a model of shape and movement, not a design ready to build. The strength of the parts has not been checked. You can [download the Blender file](../model/README.md) and move it yourself.
 
-![The whole drive. The hull, spheres and rider are transparent](images/v7-drive-xray.webp)
+![The whole drive. The hull, spheres and rider are transparent](images/v7.1-drive-xray.webp)
 
 ## Version 7.1: room for the front tyres
 
@@ -25,7 +25,7 @@ In version 7.1 the lower edge of both covers is 7 cm above the road instead of 5
 
 After the change the tyre does not touch the cover at up to 25° of steering and wheel movement from −30 to +40 mm. The smallest clearance at full steering of 22° is 6 mm to the cover and 5 mm to the spring (the spring was checked with the wheel in its normal position). Repeated tests of the drive and the covers showed no new collisions. The travel of the front suspension has not been decided, so we assumed the same as at the rear.
 
-From outside you see 2 cm more of the tyres under the covers. The springs are hidden inside the sphere. The drive drawings in this report show version 7.0. Version 6 stays as it was.
+From outside you see 2 cm more of the tyres under the covers. The springs are hidden inside the sphere. Version 6 stays as it was.
 
 ## The path of the drive
 
@@ -38,13 +38,13 @@ From outside you see 2 cm more of the tyres under the covers. The springs are hi
 
 Total ratio: 36/14 × 32/20 = 4.11. One turn of the cranks is 4.11 turns of the wheels.
 
-![Cranks and front gearbox](images/v7-crank-gearbox.webp)
+![Cranks and front gearbox](images/v7.1-crank-gearbox.webp)
 
-![Rear lean joint with the shaft inside](images/v7-lean-joint.webp)
+![Rear lean joint with the shaft inside](images/v7.1-lean-joint.webp)
 
-![The same joint at 35 degrees of lean](images/v7-lean-joint-35.webp)
+![The same joint at 35 degrees of lean](images/v7.1-lean-joint-35.webp)
 
-![Rear axle: pedals and motor on one gear](images/v7-rear-axle.webp)
+![Rear axle: pedals and motor on one gear](images/v7.1-rear-axle.webp)
 
 ## What changed from version 6
 
@@ -82,6 +82,8 @@ Total ratio: 36/14 × 32/20 = 4.11. One turn of the cranks is 4.11 turns of the 
 On the small sprocket the chain overlaps the teeth by a fraction of a millimetre. That is a simplification of the model, not a fault of the layout.
 
 ![Version 7.1 from behind](images/v7.1-rear.webp)
+
+![The rider leans 20 degrees to the right above the rear sphere, seen from behind](images/v7.1-lean-rear.webp)
 
 ## Not checked yet
 
