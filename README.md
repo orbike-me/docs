@@ -10,6 +10,8 @@ Orbike is a one-person pedal vehicle with electric assist. The rider leans like 
 
 ![Version 7.1 from the front: a helmeted rider above two black spheres covered in LEDs](reports/images/v7.1-front.webp)
 
+▶ **[Watch the version 7 film](https://youtu.be/pFDf95ce8Gw)**, 21 seconds: Orbike starts from its pedals and rides through Koszalin, Poland, into the sunset. Generated with AI: the place is real, the ride is not.
+
 ## Start here
 
 1. [The core principle](reports/R02-rider-balances-like-on-a-bike.md): why the rider keeps the balance and the track width hardly matters.
