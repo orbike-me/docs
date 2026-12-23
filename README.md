@@ -35,7 +35,7 @@ These numbers come from the 3D model. **Nothing has been built yet**, the streng
 
 The most useful thing you can do is check a number. Every report ends with a list of what has not been checked, and the [open issues](https://github.com/orbike-me/docs/issues) turn those lists into tasks. Read the [contributing guide](https://github.com/orbike-me/.github/blob/main/CONTRIBUTING.md) or ask on [Discord](https://discord.gg/kVjJN4uqZz).
 
-**No technical skills?** [Put yourself on an Orbike](https://orbike.me/make-a-film/): make a short AI film with your own photo, our pictures and your own scene, then [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml).
+**No technical skills?** [Put yourself on an Orbike](https://orbike.me/make-a-film/): make a short AI film with your own photo, our pictures and your own scene, then [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml). See our films on [Higgsfield](https://higgsfield.ai/@prcznsk/projects/orbike).
 
 ## Contents
 
