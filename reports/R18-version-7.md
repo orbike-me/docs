@@ -85,6 +85,8 @@ Total ratio: 36/14 × 32/20 = 4.11. One turn of the cranks is 4.11 turns of the 
 
 On the small sprocket the chain overlaps the teeth by a fraction of a millimetre. That is a simplification of the model, not a fault of the layout.
 
+▶ **[Watch the ride](https://youtu.be/TKVzJeD-j1M)**, a 3D animation from the model: left and right turns with the rider leaning.
+
 ![Version 7.1 from behind](images/v7.1-rear.webp)
 
 ![The rider leans 20 degrees to the right above the rear sphere, seen from behind](images/v7.1-lean-rear.webp)
