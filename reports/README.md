@@ -13,7 +13,9 @@ Every stage of the model ends with a report of its calculations and tests, inclu
 | [R07](R07-version-3.md) | 2026-11-23 | Version 3: the formula for the light picture, cable steering |
 | [R09](R09-version-4.md) | 2026-12-22 | **Version 4: the shaft and the cam**, wheel loads in a turn |
 | [R10](R10-version-5.md) | 2026-12-22 | Version 5: LEDs on a geodesic grid, cockpit, parked mode |
-| [R13](R13-version-6.md) | 2026-12-22 | **Version 6, the current public version:** riding position and tests |
+| [R13](R13-version-6.md) | 2026-12-22 | Version 6: riding position and tests |
+| [R15](R15-version-7-drive.md) | 2026-12-23 | **The pedal drive:** a shaft through the lean axis compared with a generator and motor |
+| [R18](R18-version-7.md) | 2026-12-23 | **Version 7.1, the current version:** the drive in the model, more room for the front tyres, tests |
 
 The electronics reports (R11 and R14) live with the code in [orbike-electronics](https://github.com/orbike-me/orbike-electronics), and the 3D printing report (R16) in [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print). The missing numbers are internal notes or work that is not finished.
 

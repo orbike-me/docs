@@ -8,18 +8,19 @@
 
 Orbike is a one-person pedal vehicle with electric assist. The rider leans like on a bike while four wheels, hidden under two spheres of light, stay flat on the road. This repository holds the reports behind it: what we calculated, what we tested and what we got wrong.
 
-![Version 6 from behind, rider leaning 20 degrees, wheels flat on the ground](reports/images/v6-rear.webp)
+![Version 7.1 from the front: a helmeted rider above two black spheres covered in LEDs](reports/images/v7.1-front.webp)
 
 ## Start here
 
 1. [The core principle](reports/R02-rider-balances-like-on-a-bike.md): why the rider keeps the balance and the track width hardly matters.
 2. [The shaft and the cam](reports/R09-version-4.md#the-seat-support): how ordinary parts put the pivot at road level.
-3. [Version 6](reports/R13-version-6.md): the current model, its tests and its known fault.
-4. [All reports](reports/README.md), in order.
+3. [The pedal drive](reports/R15-version-7-drive.md): why a shaft can pass through the lean axis.
+4. [Version 7.1](reports/R18-version-7.md): the current model, its tests and what is not checked yet.
+5. [All reports](reports/README.md), in order.
 
 You can also [lean the rider yourself](https://orbike.me/#lab) in the simulation on the website.
 
-## Version 6 in numbers
+## Version 7.1 in numbers
 
 | | | | |
 | --- | --- | --- | --- |
@@ -28,6 +29,7 @@ You can also [lean the rider yourself](https://orbike.me/#lab) in the simulation
 | Height with rider | 1.56 m | Lean | up to 35° |
 | Seat height | 0.72 m | Turn radius | 4.1 m |
 | Wheelbase | 1.66 m | Motor | 250 W, assist up to 25 km/h |
+| Pedal drive | chain, shaft and bevel gears | Ratio | 4.11 wheel turns per crank turn |
 
 These numbers come from the 3D model. **Nothing has been built yet**, the strength of the frame has not been calculated, and the masses are estimates.
 

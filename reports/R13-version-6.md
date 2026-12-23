@@ -64,7 +64,7 @@ The body shape, the distance between the spheres, the frame and the suspension d
 
 Width 0.70 m (v5: 0.77 m, because the mudguards were wider), length 2.49 m.
 
-> **Known fault, found after this report.** The 87 settings did not include suspension movement. A later check found that the front tyre touches the lower edge of its cover when the wheel drops while steered, and reaches the spring above 15° of steering. Version 6 keeps this fault; the next version has to fix it.
+> **Known fault, found after this report.** The 87 settings did not include suspension movement. A later check found that the front tyre touches the lower edge of its cover when the wheel drops while steered, and reaches the spring above 15° of steering. Version 6 keeps this fault; [version 7.1](R18-version-7.md) fixes it.
 
 The knees bend more than on a bicycle, because the feet have to fit above the frame. Only a full-size mock-up will show whether that is comfortable on a longer ride.
 
