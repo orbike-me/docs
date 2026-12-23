@@ -1,7 +1,5 @@
 # Orbike brand files
 
-**These files are not covered by the licence of this repository.** You may use the unchanged logo to link to Orbike or to write and talk about it. The [brand rules](https://github.com/orbike-me/.github/blob/main/TRADEMARKS.md) explain the rest.
-
 ## The logo
 
 ![Orbike logo on a dark background](logo-light/orbike-horizontal-banner.png)

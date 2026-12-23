@@ -40,4 +40,4 @@ The full story, with tests and open questions, is in report [R18](../reports/R18
 
 ## Licence
 
-Copyright (C) 2026 [Visaroy](https://visaroy.com). The model is Open Hardware under [CERN-OHL-S-2.0](LICENSE): you may use and change it, and what you publish from it stays open. Pictures and this text are under [CC BY-SA 4.0](../LICENSE). The Orbike name and logo are not covered; see the [brand rules](https://github.com/orbike-me/.github/blob/main/TRADEMARKS.md).
+Copyright (C) 2026 [Visaroy](https://visaroy.com). Model: [CERN-OHL-S-2.0](LICENSE). Pictures and text: [CC BY-SA 4.0](../LICENSE).

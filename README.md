@@ -58,7 +58,6 @@ Copyright (C) 2026 [Visaroy](https://visaroy.com). Full notice: [NOTICE.md](NOTI
 
 - Reports and pictures: [CC BY-SA 4.0](LICENSE). Credit "Orbike by Visaroy, orbike.me".
 - The 3D model and the mechanical design: [CERN-OHL-S-2.0](model/LICENSE).
-- The Orbike name and everything in [brand](brand) are not covered by these licences; see the [brand rules](https://github.com/orbike-me/.github/blob/main/TRADEMARKS.md).
 
 The documents are shared without any warranty. If you build from them, you are responsible for testing the result and for the law where you ride.
 
