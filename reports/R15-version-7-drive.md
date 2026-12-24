@@ -141,7 +141,7 @@ With these assumptions, a rider at 100 W without a battery does about 12 km/h on
 
 ## Suggested order of work
 
-1. A small 3D-printed model that shows the principle: a shaft through a hollow rear joint. It is now in [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print).
+1. A small 3D-printed model that shows the principle: a shaft through a hollow rear joint. It is now in [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print), where the version 7.1 model follows this drive.
 2. A test rig: only the joint with the shaft, leaned to 35° under load. Measure the losses and the tipping torque.
 3. The rear axle with motor, clutches and battery. It is useful for both options.
 4. The whole drive in the version 7 model ([done](R18-version-7.md)), then in a prototype.

@@ -1,4 +1,4 @@
-<p align="center"><img src="brand/logo-light/orbike-horizontal-banner.png" alt="Orbike" width="420"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/orbike-me/.github/main/profile/assets/banner.jpg" alt="Orbike" width="100%"></p>
 
 # Orbike design documents
 
@@ -19,7 +19,8 @@ Orbike is a one-person pedal vehicle with electric assist. The rider leans like 
 3. [The pedal drive](reports/R15-version-7-drive.md): why a shaft can pass through the lean axis.
 4. [Version 7.1](reports/R18-version-7.md): the current model, its tests and what is not checked yet.
 5. [The 3D model](model/README.md): a Blender file you can lean, steer and take apart.
-6. [All reports](reports/README.md), in order.
+6. [The 3D print model](https://github.com/orbike-me/orbike-3d-print): version 7.1 at 1:10 scale, and the simpler version 6. Nobody has printed them yet.
+7. [All reports](reports/README.md), in order.
 
 You can also [lean the rider yourself](https://orbike.me/#lab) in the simulation on the website.
 
@@ -48,7 +49,6 @@ The most useful thing you can do is check a number. Every report ends with a lis
 | --- | --- |
 | [reports](reports) | Design reports with pictures |
 | [model](model) | Version 7.1 as a Blender file |
-| [brand](brand) | Logo files and colours |
 
 Related repositories: [orbike-electronics](https://github.com/orbike-me/orbike-electronics), [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print), [orbike-web](https://github.com/orbike-me/orbike-web).
 

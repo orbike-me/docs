@@ -17,7 +17,7 @@ Every stage of the model ends with a report of its calculations and tests, inclu
 | [R15](R15-version-7-drive.md) | 2026-12-23 | **The pedal drive:** a shaft through the lean axis compared with a generator and motor |
 | [R18](R18-version-7.md) | 2026-12-23 | **Version 7.1, the current version:** the drive in the model, more room for the front tyres, tests |
 
-The electronics reports (R11 and R14) live with the code in [orbike-electronics](https://github.com/orbike-me/orbike-electronics), and the 3D printing report (R16) in [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print). The missing numbers are internal notes or work that is not finished.
+The electronics reports (R11 and R14) live with the code in [orbike-electronics](https://github.com/orbike-me/orbike-electronics), and the 3D printing reports in [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print): [R21](https://github.com/orbike-me/orbike-3d-print/blob/main/docs/R21-print-model-v7.1.md) for version 7.1 and [R16](https://github.com/orbike-me/orbike-3d-print/blob/v6/docs/R16-print-model.md) for version 6. The missing numbers are internal notes or work that is not finished.
 
 The reports were written in Polish and translated with the help of AI. Internal file paths and project housekeeping are left out; the numbers are unchanged. If a sentence makes no sense, please [open an issue](https://github.com/orbike-me/docs/issues).
 

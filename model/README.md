@@ -4,7 +4,7 @@
 
 [orbike-v7.1.blend](orbike-v7.1.blend) (7 MB) is the complete model for [Blender](https://www.blender.org/download/), with the rider, the LEDs and the pedal drive. It was saved in Blender 5.3. The screen pictures are packed inside, and the file needs no add-ons or scripts.
 
-It is a model of shape and movement, not a CAD design ready to build. The strength of the parts has not been calculated, and nothing has been built yet. For something you can print, see the [3D print model](https://github.com/orbike-me/orbike-3d-print) of version 6.
+It is a model of shape and movement, not a CAD design ready to build. The strength of the parts has not been calculated, and nothing has been built yet. For something you can print, see the [3D print model](https://github.com/orbike-me/orbike-3d-print) of version 7.1 at 1:10 scale; nobody has printed it yet.
 
 ▶ Animations rendered from this model: [how the pedal drive works](https://youtu.be/bw3HZExq-7s) and [the ride](https://youtu.be/TKVzJeD-j1M).
 

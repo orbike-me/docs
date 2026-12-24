@@ -1,6 +1,6 @@
 # R18: Version 7, a mechanical pedal drive
 
-*2026-12-23. Version 7.1, accepted the same day. It is based on version 6 ([R13](R13-version-6.md)) and drive option A from [R15](R15-version-7-drive.md). Report R16 is about the [3D print model](https://github.com/orbike-me/orbike-3d-print), and R17 about the logo.*
+*2026-12-23. Version 7.1, accepted the same day. It is based on version 6 ([R13](R13-version-6.md)) and drive option A from [R15](R15-version-7-drive.md). Reports R16 and R21 are about the [3D print models](https://github.com/orbike-me/orbike-3d-print) of versions 6 and 7.1, and R17 about the logo.*
 
 ![Version 7.1 from the front: a helmeted rider above two black spheres covered in LEDs](images/v7.1-front.webp)
 
